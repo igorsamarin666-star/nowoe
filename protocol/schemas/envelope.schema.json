@@ -1,0 +1,4 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object",
+ "required":["v","id","type","ts"],
+ "properties":{"v":{"const":1},"id":{"type":"string"},"type":{"type":"string"},
+ "ts":{"type":"integer"},"re":{"type":"boolean"},"payload":{"type":"object"}}}
